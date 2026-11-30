@@ -5,5 +5,8 @@
              "bones/femur_l.stl",
              "bones/patella_l.stl",
              "bones/tibia_no_fib_l.stl",
-             "bones/fibula_l.stl"]
+             "bones/fibula_l.stl",
+             "bones/talus_l.stl",
+             "bones/calcn_l.stl",
+             "bones/toes_l.stl"]
 }
